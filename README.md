@@ -97,7 +97,13 @@ The standalone Vani files are on the [Vani releases page](https://github.com/sud
 <details>
 <summary><b>Installing the standalone app</b></summary>
 
-- **Linux**: unpack the file, then run `./install.sh` in its folder as your normal user. To remove it,
+- **Linux**: one command installs or updates it (Arch, Omarchy, Ubuntu, Debian, Fedora). Paste it in a terminal (on Omarchy: `Super + Enter`):
+
+  ```sh
+  curl -fsSL https://raw.githubusercontent.com/sudharamachandranrajeev/vani-social-media-manager/main/install-linux.sh | bash
+  ```
+
+  It installs the libraries Vani needs (on Arch and Omarchy with `pacman`), downloads the newest release, checks it (SHA-256) and adds Vani to your app menu. **To update, run the same line again**; your data is kept. To remove it, add `| bash -s -- --uninstall` instead. Or by hand: unpack the file, then run `./install.sh` in its folder as your normal user. To remove it,
   run `./install.sh --uninstall`. Your data stays. Vani needs a running keyring (GNOME Keyring or
   KWallet).
 - **Windows**: run the setup file. If Windows says *"Windows protected your PC"*, click **More info →
